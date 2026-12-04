@@ -13,11 +13,7 @@ const awsRegion = process.env.AWS_REGION
 const snsCGMobilNummer = process.env.AWS_SNS_NUMBER
 const snsSkysportNummer = process.env.AWS_SNS_SKY_NUMBER
 
-//local SMS via AWS SNS
-/* const smsIDKey="AKIAQPMQAGARLOVZ3EFI"
-const smsHemligKey="RbUHdzcv2ZDJU15E+7ggm7+TmHwBnDfCF3Jlnpb1"
-const awsRegion="eu-north-1"
-const smsSenderID="Skysport" */
+
 
 
 
