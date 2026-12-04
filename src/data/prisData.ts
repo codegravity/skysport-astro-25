@@ -4,6 +4,12 @@ export const transportUp = {
     skistarLift: '200 kr',
 }
 
+export const tandemBookingMeta = {
+    maxYear: '2027',
+    flygPris: '1.800 kr',
+    flygFotoPris: '2.200 kr',
+}
+
 export const kursPriser26 = [ 
     {
         kursName: 'Grundkurs',

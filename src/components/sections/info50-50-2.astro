@@ -92,10 +92,10 @@ const anchorLink = content.infoAnchorLink || '';
 
   <!-- Text  col -->
    <div class={content.infoColR || 'sm:order-2'}></div>
-        <ul class="w-full  flex flex-col items-center md:items-start text-center md:text-left">
+        <div class="w-full flex flex-col items-center md:items-start text-center md:text-left">
             { content.infoText &&
                 content.infoText.map((text) => (
-                    
+                    <>
                     <p class="mt-3 text-lg text-gray-800 dark:text-neutral-400 text-balance text-pretty">{text.preText} 
                         <span class:list={text.spanClasses} >{text.spanText}</span>
                         { text.postText }
@@ -126,9 +126,9 @@ const anchorLink = content.infoAnchorLink || '';
                   ))} 
 
                   </ul>
+                    </>
                 ))
             }
-        
         </div>
         {content.infoPostText &&
             <div class:list={content.postTextClasses} >{content.infoPostText}</div>

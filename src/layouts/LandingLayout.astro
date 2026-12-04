@@ -51,15 +51,9 @@ const { title, description, keywords } = Astro.props;
 
     
     <!-- Preline UI -->
-  <script>  import "preline/dist/preline.js";    </script>
-
- 
- <!--  <script>
-        document.addEventListener("astro:page-load", async () => {
-          const preline = await import("preline/dist/preline.js");
-          preline.HSStaticMethods.autoInit();
-        });
-  </script> -->
+    <script>
+      import "preline";
+    </script>
   <script is:inline>
   document.addEventListener('astro:after-swap', () => {
     if (typeof gtag === 'function' && typeof process.env.PUBLIC_GA4_ID !== 'undefined') {

@@ -96,7 +96,6 @@ const { content } = Astro.props;
         <p class="text-gray-800 dark:text-neutral-500 text-balance text-semibold">{content.listItemsIntro}</p>
         <!-- End Title -->
         {content.listItems && content.listItems.length > 0 && (
-        <!-- List -->
         
         <ul class="space-y-2 sm:space-y-4">
           {content.listItems.map((item) => ( 
@@ -117,7 +116,6 @@ const { content } = Astro.props;
 
          
         </ul>
-        <!-- End List -->
         )}
                    <p class="text-gray-500 dark:text-neutral-500 text-balance">
             {content.postText}

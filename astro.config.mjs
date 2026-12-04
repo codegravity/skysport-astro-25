@@ -67,7 +67,7 @@ export default defineConfig({
   }),  
 
 // use node for local dev
-  /* adapter: node({
+/*   adapter: node({
       mode: 'standalone'
     }) */
-});
+}); 

@@ -33,10 +33,9 @@ const pageKlass = content.bookingPageClass + '  gap-12' + ' max-w-[85rem] '
         <section class="">
             
            {/*  <div class="site-container  gap-6 px-0 md:py-24 py-12 px-4 sm:px-6 lg:px-6 grid grid-cols-1 lg:grid-cols-1 gap-12 items-center "> */}
-            <div class='gap-6 px-0 mx-auto px-4 sm:px-6 lg:px-6 grid grid-cols-1  gap-8 items-center 'class:list={[ pageKlass]}  ><!-- för boka sidan -->
+            <div class:list={["gap-6 px-0 mx-auto px-4 sm:px-6 lg:px-6 grid grid-cols-1 gap-8 items-center", pageKlass]}><!-- för boka sidan -->
                
          { content.tandemProducts.map((tandemproduct) => (
-            <!-- Card -->         
                 <div class="block border border-slate-400 rounded-lg  p-4  dark:border-neutral-700  bg-white dark:bg-slate-600  ">
                     <div class=" hidden sm:block relative top-0 left-0 z-10 w-1/5">
                         { tandemproduct.foto === 0 ? 
@@ -71,8 +70,6 @@ const pageKlass = content.bookingPageClass + '  gap-12' + ' max-w-[85rem] '
                         </p>
                     </div>    
                 </div>
-                
-            <!-- End Card -->
          ))}
      </div>
         </section>

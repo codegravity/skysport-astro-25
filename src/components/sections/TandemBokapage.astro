@@ -23,10 +23,11 @@ import "@assets/css/flatpickr.css";
 import "@assets/css/flatpickrDark.css";
 
 import { transportUp } from "@data/prisData";
+import { tandemBookingMeta } from "@data/prisData";
 import SuccessAlert from "@components/elements/modals/successAlert.astro";
 const skysportUpISO =  transportUp.skysportBus;
 const skistarUpISO = transportUp.skistarLift;
-
+const tandemMaxYear = tandemBookingMeta.maxYear;
 
 const TandemPriceCardContent = {
 bookingPageClass: 'lg:grid-cols-1',
@@ -138,7 +139,7 @@ bookingPage : 'boka',
         <svg class="hs-accordion-active:block hs-accordion-active:text-slate-200 hs-accordion-active:group-hover:text-blue-600 hidden size-5 text-bold text-gray-200 group-hover:text-gray-200 dark:text-neutral-200" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M5 12h14"></path>
         </svg>
-        Upptransport:
+        Upptransport {tandemMaxYear}:
       </button>
       <div id="hs-basic-collapse-four" class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region" aria-labelledby="hs-basic-heading-four">
         <div class="pb-4 px-4 md:px-6">
@@ -223,8 +224,6 @@ bookingPage : 'boka',
                                   </div>
                                 </div>
                                 <p class="hidden text-sm text-red-600 mt-2" id="hs-email-error-helper">Please enter a valid email address.</p>
-
-                              </div><!-- end col 2 -->
                          </div>
 
                         <div class="py-2 sm:py-0">
@@ -238,8 +237,6 @@ bookingPage : 'boka',
 <!--                             <p>Om det är något mer du vill informera oss om eller fråga, kan du skriva det här! Om bokningen gäller för mer än en person kan ni meddela oss via detta meddelande.</p>
  -->                        </div>
 
-                    
-                        </div>
                         <!-- End Grid -->
 
                         <!-- Checkbox -->
@@ -276,6 +273,8 @@ bookingPage : 'boka',
     import flatpickr from "flatpickr"
     import  {Swedish}  from "flatpickr/dist/l10n/sv.js"
 
+
+
    function datepickerCG () {
         flatpickr('#flatpickr-date', {
         monthSelectorType: 'static',
@@ -290,7 +289,7 @@ bookingPage : 'boka',
         'locale': Swedish,
         weekNumbers: true,
         minDate: 'today',
-        maxDate: '2027-12-31',
+        maxDate: `2027-12-31`,
         })
     };
  datepickerCG();

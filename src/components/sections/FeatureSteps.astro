@@ -76,7 +76,6 @@ const { content } = Astro.props;
         </div>
         <!-- End Heading -->
         {content.stepsText.map((text, index) => (
-        <!-- Item -->
         <div class="flex gap-x-5 ms-1">
           <!-- Icon -->
           <div class="relative last:after:hidden after:absolute after:top-8 after:bottom-0 after:start-4 after:-translate-x-[0.5px] after:border-s after:border-gray-200 dark:after:border-neutral-700">
@@ -97,9 +96,7 @@ const { content } = Astro.props;
               }
             </p>
           </div>
-          <!-- End Right Content -->
         </div>
-        <!-- End Item -->
   ))}
         {content.stepsPostText &&
         <div class="flex gap-x-5 ms-1">
