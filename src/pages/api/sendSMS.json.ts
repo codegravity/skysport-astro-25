@@ -14,10 +14,6 @@ const snsCGMobilNummer = process.env.AWS_SNS_NUMBER
 const snsSkysportNummer = process.env.AWS_SNS_SKY_NUMBER
 
 
-
-
-
-
 const snsClient = new SNSClient({
   region: awsRegion,
   credentials: {
